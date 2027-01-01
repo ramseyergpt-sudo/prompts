@@ -84,7 +84,7 @@ Write one Markdown file per work, or one per chapter for a long book. Each file 
 - **Meaning first.** Translate what the text means, in natural modern prose, not word for word. Don't paraphrase, summarise, abridge or improve the argument.
 - **Keep the voice and period.** Don't modernise the author's beliefs, soften harsh passages or add political correctness. Don't make old prose sound like today's either: plain, dignified English suits most older texts.
 - **Scripture and quotations:** when the author quotes a well-known text, use an established translation of the same period and tradition (for example the King James Version for a German Protestant text of 1800), and name it in the header.
-- **Names and places:** keep personal names as written. Use the usual modern form of place names, with the original in a note the first time.
+- **Names and places:** keep personal names as written. (Handwritten records are an exception: see step 10.) Use the usual modern form of place names, with the original in a note the first time.
 - **Terms of art** (church, legal, farming, coins, measures, offices): keep the original word in italics with a gloss in square brackets the first time, e.g. *Täufer* [Anabaptists], *Batzen* [a small coin], then use the English. Record each one in the glossary (step 6).
 - **Dialect and old spelling:** read through them to the standard language, and note in a TN where a dialect word carries a meaning the standard word would lose.
 - **Dates, money and measures:** keep them as the author gave them (Old Style dates, local currency, local units). Explain them in a TN if needed; don't convert silently.
@@ -122,3 +122,19 @@ The same steps apply to articles. In addition:
 - **Check the licence** on the article page itself. Open-access articles are often CC BY, but not always: some journals add NC or ND.
 - **Keep the scholarly apparatus as it is:** the citations, reference list, figure numbers, table numbers and DOI stay in the original form. Translate figure captions, table headings and the abstract.
 - **Keep technical terms** consistent with the field's standard translations, and gloss any that have none.
+
+### 10. Handwritten records
+
+Minutes, registers and letters follow the same steps, with these changes:
+
+- **Read the page images directly.** Cut one image per page and check that the page numbers match the images at the start, middle and end of every volume: the offset can differ from one volume to the next. Zoom in on every name, place, sum and date that isn't plain.
+- **Never fill in from expectation.** Official writing is full of set phrases, so a wrong guess looks convincing. Put `[?]` after a doubtful reading and `[...]` where there is none, at the same place in both columns.
+- **Learn the hand first, and write down its traps.** Look-alike letters turn one real surname into another: in the minutes of Bern's Anabaptist Chamber, a capital G looks like a B, and *Grim* was first read as *Brim*. Compare doubtful capitals side by side with sure examples from the same pages, and pass each trap on to everyone who reads later pages.
+- **Rows:** one per paragraph, heading, date, attendance list or new subject in the margin. Start a new row at each new page, and number rows page.row, because such books have no chapters. This is the one exception to "never split a paragraph".
+- **Mark what the page shows:** {margin notes} in braces where they stand, ~~struck out~~, ^added later^. Keep abbreviations and cut-off endings as written. Note any recurring sign, and say so if its meaning is unknown.
+- **Names:** in the translation, use the usual modern form of a surname or place only when it is certain (*Rambseyer* becomes Ramseyer, *Signauw* becomes Signau). The original column keeps the spelling.
+- **The record's own contradictions stay:** two dates for one order, two first names for one woman, a sum that doesn't add up. Explain them in a note. Redoing the arithmetic is also a good test of whether you read the figures right.
+- **Share one list of terms.** If several readers or sessions divide a long book, fix the translation of each office, coin and legal term in one list, and add new terms as they turn up. When a phrase puzzles you, gather every passage that uses it before you settle the English: five plain uses explain the one unclear one.
+- **Let a script check the form:** no page missing, no empty cell, figures and doubt marks present on both sides, dates in the chosen order. It can't check the reading.
+- **Test the reading with a second, blind one.** Have a sample transcribed again by a reader who hasn't seen the first version, list every difference, and settle each one on the image. Report how many words differed. **Two AI readings that agree are not proof:** they can share a mistake, and a second reader who was told about a letter trap isn't independent on that letter.
+- **Photographs of the pages** often have their own rights, even when the text is free. Link to them unless you have permission to show them. If you use another picture instead, say in the caption that it isn't from the book, and give its source.
