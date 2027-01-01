@@ -88,6 +88,7 @@ Write one Markdown file per work, or one per chapter for a long book. Each file 
 - **Terms of art** (church, legal, farming, coins, measures, offices): keep the original word in italics with a gloss in square brackets the first time, e.g. *Täufer* [Anabaptists], *Batzen* [a small coin], then use the English. Record each one in the glossary (step 6).
 - **Dialect and old spelling:** read through them to the standard language, and note in a TN where a dialect word carries a meaning the standard word would lose.
 - **Dates, money and measures:** keep them as the author gave them (Old Style dates, local currency, local units). Explain them in a TN if needed; don't convert silently.
+- **Date order:** in the translation, headings, notes and summaries, use the date order your readers expect, and keep to it throughout (for example "December 4, 1743" for American readers, "4 December 1743" for British ones). The original column keeps its dates exactly as written.
 - **Uncertainty:** where you aren't sure of a reading or a meaning, translate your best reading, mark it `[?]`, and explain the alternatives in a TN. Never hide a doubt.
 
 ### 6. Notes and glossary
